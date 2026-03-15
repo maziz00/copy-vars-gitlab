@@ -267,7 +267,7 @@ GOOS=darwin GOARCH=arm64 go build -o dist/gitlab-var-sync-darwin-arm64 .
 
 ---
 
-## Author
+## About Me
 
 **Mohamed AbdelAziz** Senior DevOps Architect
 12 years infrastructure engineering, build production grade GitLab CI/CD pipelines with GitOps, DevSecOps, Governesss in place.
