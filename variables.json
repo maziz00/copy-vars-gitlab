@@ -1,0 +1,157 @@
+{
+    "variables": [
+        {
+            "key": "GOOGLE_AUTH_PROVIDER_X509_CERT_URL_DEV"
+        },
+        {
+            "key": "GOOGLE_AUTH_PROVIDER_X509_CERT_URL_PROD"
+        },
+        {
+            "key": "GOOGLE_AUTH_PROVIDER_X509_CERT_URL_QA"
+        },
+        {
+            "key": "GOOGLE_AUTH_PROVIDER_X509_CERT_URL_TESTING"
+        },
+        {
+            "key": "GOOGLE_AUTH_URI_DEV"
+        },
+        {
+            "key": "GOOGLE_AUTH_URI_PROD"
+        },
+        {
+            "key": "GOOGLE_AUTH_URI_QA"
+        },
+        {
+            "key": "GOOGLE_AUTH_URI_TESTING"
+        },
+        {
+            "key": "GOOGLE_CLIENT_EMAIL_DEV"
+        },
+        {
+            "key": "GOOGLE_CLIENT_EMAIL_PROD"
+        },
+        {
+            "key": "GOOGLE_CLIENT_EMAIL_QA"
+        },
+        {
+            "key": "GOOGLE_CLIENT_EMAIL_TESTING"
+        },
+        {
+            "key": "GOOGLE_CLIENT_ID_DEV"
+        },
+        {
+            "key": "GOOGLE_CLIENT_ID_PROD"
+        },
+        {
+            "key": "GOOGLE_CLIENT_ID_QA"
+        },
+        {
+            "key": "GOOGLE_CLIENT_ID_TESTING"
+        },
+        {
+            "key": "GOOGLE_CLUSTER_NAME_DEV"
+        },
+        {
+            "key": "GOOGLE_CLUSTER_NAME_PROD"
+        },
+        {
+            "key": "GOOGLE_CLUSTER_NAME_QA"
+        },
+        {
+            "key": "GOOGLE_CLUSTER_NAME_TESTING"
+        },
+        {
+            "key": "GOOGLE_DB_CREDENTIALS_DEV"
+        },
+        {
+            "key": "GOOGLE_DB_CREDENTIALS_PROD"
+        },
+        {
+            "key": "ONECLICK_LIMITS_CPU"
+        },
+        {
+            "key": "ONECLICK_LIMITS_MEMORY"
+        },
+        {
+            "key": "ONECLICK_MYSQL_PASSWORD"
+        },
+        {
+            "key": "ONECLICK_MYSQL_USERNAME"
+        },
+        {
+            "key": "ONECLICK_REPLICA_COUNT_DISPATCHER"
+        },
+        {
+            "key": "ONECLICK_REPLICA_COUNT_WORKER"
+        },
+        {
+            "key": "ONECLICK_REQUESTS_CPU"
+        },
+        {
+            "key": "ONECLICK_REQUESTS_MEMORY"
+        },
+        {
+            "key": "GOOGLE_TYPE"
+        },
+        {
+            "key": "GOOGLE_PROJECT_ID_DEV"
+        },
+        {
+            "key": "GOOGLE_PROJECT_ID_TESTING"
+        },
+        {
+            "key": "GOOGLE_PROJECT_ID_QA"
+        },
+        {
+            "key": "GOOGLE_PROJECT_ID_PROD"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_ID_DEV"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_ID_TESTING"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_ID_QA"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_ID_PROD"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_DEV"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_TESTING"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_QA"
+        },
+        {
+            "key": "GOOGLE_PRIVATE_KEY_PROD"
+        },
+        {
+            "key": "GOOGLE_TOKEN_URI_DEV"
+        },
+        {
+            "key": "GOOGLE_TOKEN_URI_TESTING"
+        },
+        {
+            "key": "GOOGLE_TOKEN_URI_QA"
+        },
+        {
+            "key": "GOOGLE_TOKEN_URI_PROD"
+        },
+        {
+            "key": "GOOGLE_X509_CERT_URL_DEV"
+        },
+        {
+            "key": "GOOGLE_X509_CERT_URL_TESTING"
+        },
+        {
+            "key": "GOOGLE_X509_CERT_URL_QA"
+        },
+        {
+            "key": "GOOGLE_X509_CERT_URL_PROD"
+        }
+    ]
+}
