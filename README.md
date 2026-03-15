@@ -267,12 +267,11 @@ GOOS=darwin GOARCH=arm64 go build -o dist/gitlab-var-sync-darwin-arm64 .
 
 ---
 
-## About
+## Author
 
-Built by [Mohamed AbdelAziz](https://github.com/maziz00) — Senior DevOps Engineer (12 years, CKA/CKAD/AWS SA) based in the UAE.
+**Mohamed AbdelAziz** Senior DevOps Architect
+12 years infrastructure engineering, build production grade GitLab CI/CD pipelines with GitOps, DevSecOps, Governesss in place.
 
-If you work with GitLab CI/CD at scale, subscribe to [**The DevOps Dispatch**](https://medium.com/@maziz00) — practical DevOps patterns from real MENA enterprise deployments, no filler.
+- [LinkedIn](https://www.linkedin.com/in/maziz00/) | [Medium](https://medium.com/@maziz00) | [Upwork](https://www.upwork.com/freelancers/maziz00?s=1110580753140797440) | [Consulting](https://calendly.com/maziz00/devops)
 
 ---
-
-*Suggested repo name: `gitlab-var-sync`*
